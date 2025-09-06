@@ -46,7 +46,8 @@ export default async function deployScript(deployOptions: DeployOptions) {
 
   await deployStylusContract({
     contract: "erc721-example",
-    name: "erc721-example",
+    name: "SS2-ERC721-NFT",
+    //constructorArgs: ["SS2-ERC721-NFT", "SS2NFT", "https://api.example.com/metadata/"],
     ...deployOptions,
   });
 
